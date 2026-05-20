@@ -1,0 +1,64 @@
+/* ─── Reset & Base ─────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary:       #01b1ed;
+  --primary-dark:  #018bba;
+  --primary-darker:#01779f;
+  --accent:        #e22c8b;
+
+  --bg:            #f0f7fb;
+  --bg-card:       #ffffff;
+  --bg-card-back:  #01b1ed;
+
+  --text:          #0a2233;
+  --text-muted:    #5a7e94;
+  --text-on-primary: #ffffff;
+
+  --border:        #c2dff0;
+  --shadow:        0 4px 20px rgba(1, 136, 186, 0.15);
+  --shadow-hover:  0 8px 32px rgba(1, 136, 186, 0.25);
+
+  --radius:        14px;
+  --radius-sm:     8px;
+
+  --font-heading: 'Raleway', sans-serif;
+  --font-body:    'Jost', sans-serif;
+}
+
+html {
+  font-size: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+/* ─── Utility ───────────────────────────────────────────── */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
